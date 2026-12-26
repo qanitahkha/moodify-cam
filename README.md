@@ -80,7 +80,7 @@ python train.py --data data
 ![Playlist](assets/demo3.png)
 
 ## Tim
-Proyek kelompok UAS. Ide dan pengembangan kode oleh **Qanitah Khaula A.**.
+Ide dan pengembangan kode oleh **Qanitah Khaula A.**.
 
 Anggota kelompok: Qanitah Khaula A., Zakia Minhatul Maula, Desty Putri Puspitasari, Bunga Arliana Nabila S.
 
