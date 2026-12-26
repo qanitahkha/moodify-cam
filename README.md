@@ -10,16 +10,16 @@
 
 </div>
 
-Aplikasi yang membaca ekspresi wajah dari kamera atau foto, lalu merekomendasikan musik sesuai suasana hati. Proyek UAS Machine Learning, Teknik Informatika, Universitas Negeri Surabaya.
+Aplikasi yang membaca ekspresi wajah dari kamera atau foto, lalu merekomendasikan musik sesuai suasana hati. Final Project Machine Learning, Teknik Informatika, Universitas Negeri Surabaya.
 
-## ✨ Fitur
-- 📸 Kamera langsung atau unggah foto
-- 🧠 7 emosi dengan ResEmoteNet (CNN + Squeeze-and-Excitation + Residual)
-- 🌙 CLAHE otomatis untuk foto redup
-- 🔍 Grad-CAM untuk melihat area wajah yang diperhatikan model
-- 🎧 Playlist Indonesia, Barat, dan instrumental dengan link YouTube dan Spotify
-- 🔄 Pilih musik untuk menemani atau mengubah suasana
-- 📈 Riwayat mood per sesi, bisa diunduh
+## Fitur
+- Kamera langsung atau unggah foto
+- 7 emosi dengan ResEmoteNet (CNN + Squeeze-and-Excitation + Residual)
+- CLAHE otomatis untuk foto redup
+- Grad-CAM untuk melihat area wajah yang diperhatikan model
+- Playlist Indonesia, Barat, dan instrumental dengan link YouTube dan Spotify
+- Pilih musik untuk menemani atau mengubah suasana
+- Riwayat mood per sesi, bisa diunduh
 
 ## Cara Kerja
 `Foto/Kamera → Deteksi wajah (Haar Cascade) → CLAHE → ResEmoteNet → Grad-CAM → Rekomendasi musik`
@@ -74,10 +74,15 @@ Unduh [FER2013](https://www.kaggle.com/datasets/msambare/fer2013), ekstrak ke `d
 python train.py --data data
 ```
 
-## Tim
-Proyek kelompok UAS. Ide dan pengembangan kode oleh **Qanitah Khaula Artyana**.
+## Demo
+![Tampilan awal](assets/demo1.png)
+![Hasil deteksi](assets/demo2.png)
+![Playlist](assets/demo3.png)
 
-Anggota kelompok: Qanitah Khaula Artyana, Zakia Minhatul Maula, Desty Putri Puspitasari, Bunga Arliana Nabila S.
+## Tim
+Proyek kelompok UAS. Ide dan pengembangan kode oleh **Qanitah Khaula A.**.
+
+Anggota kelompok: Qanitah Khaula A., Zakia Minhatul Maula, Desty Putri Puspitasari, Bunga Arliana Nabila S.
 
 ## Kredit
 Arsitektur ResEmoteNet (`approach/ResEmoteNet.py`) berasal dari [ArnabKumarRoy02/ResEmoteNet](https://github.com/ArnabKumarRoy02/ResEmoteNet), lisensi MIT (lihat `LICENSE`).
