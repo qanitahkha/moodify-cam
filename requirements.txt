@@ -1,0 +1,9 @@
+torch>=2.1
+torchvision>=0.16
+streamlit>=1.40
+opencv-python-headless>=4.9,<5
+numpy
+pandas
+Pillow
+scikit-learn
+matplotlib
